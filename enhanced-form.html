@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enhanced HTML5 Content & Forms</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header, footer {
+      background: #004080;
+      color: white;
+      padding: 1em;
+      text-align: center;
+    }
+    main {
+      padding: 2em;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+    }
+    section {
+      margin-bottom: 2em;
+    }
+    h2 {
+      color: #004080;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1em;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 0.75em;
+      text-align: left;
+    }
+    form {
+      display: grid;
+      gap: 1em;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 1em;
+      border-radius: 8px;
+    }
+    legend {
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.5em;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 0.5em;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      background-color: #004080;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #0059b3;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Enhanced HTML5 Content & Forms</h1>
+    <p>Assignment Demonstration Page</p>
+  </header>
+
+  <main>
+    <!-- Section 1: Lists and Tables -->
+    <section id="content">
+      <h2>Organized Content: Lists & Tables</h2>
+
+      <h3>Favorite Web Development Tools</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Git & GitHub</li>
+        <li>Chrome DevTools</li>
+        <li>Figma for UI Design</li>
+      </ul>
+
+      <h3>Top HTML5 Elements Comparison</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Element</th>
+            <th>Purpose</th>
+            <th>Example Usage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>&lt;section&gt;</td>
+            <td>Defines a thematic grouping of content.</td>
+            <td>Used to separate parts of a webpage logically.</td>
+          </tr>
+          <tr>
+            <td>&lt;video&gt;</td>
+            <td>Embeds video content.</td>
+            <td>Allows media playback directly in the browser.</td>
+          </tr>
+          <tr>
+            <td>&lt;form&gt;</td>
+            <td>Collects user input data.</td>
+            <td>Used for surveys, sign-ups, or contact pages.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section 2: Media -->
+    <section id="media">
+      <h2>Embedded Media</h2>
+
+      <figure>
+        <img src="https://via.placeholder.com/600x300" alt="Placeholder example image" width="100%" />
+        <figcaption>An example image embedded using HTML5 semantic elements.</figcaption>
+      </figure>
+
+      <h3>Sample Audio</h3>
+      <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+
+      <h3>Sample Video</h3>
+      <video controls width="100%">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- Section 3: HTML5 Form -->
+    <section id="form-section">
+      <h2>User Information Form</h2>
+      <form action="#" method="post" autocomplete="on">
+        
+        <fieldset>
+          <legend>Personal Details</legend>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3" />
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required />
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required />
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Information</legend>
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" placeholder="Choose a username" required minlength="4" maxlength="15" />
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" placeholder="Create a strong password" required minlength="6" pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$" title="Password must be at least 6 characters, with one letter and one number." />
+
+          <label for="confirm-password">Confirm Password:</label>
+          <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required />
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+          <label for="color">Favorite Color:</label>
+          <input type="color" id="color" name="color" />
+
+          <label for="country">Country:</label>
+          <select id="country" name="country" required>
+            <option value="">Select your country</option>
+            <option>United States</option>
+            <option>Canada</option>
+            <option>United Kingdom</option>
+            <option>Australia</option>
+          </select>
+
+          <label for="newsletter">
+            <input type="checkbox" id="newsletter" name="newsletter" />
+            Subscribe to our newsletter
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional Comments</legend>
+          <label for="comments">Message:</label>
+          <textarea id="comments" name="comments" rows="4" placeholder="Your message here..."></textarea>
+        </fieldset>
+
+        <button type="submit">Submit Form</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 HTML5 Assignment Demo | Designed by Student</p>
+  </footer>
+</body>
+</html>
